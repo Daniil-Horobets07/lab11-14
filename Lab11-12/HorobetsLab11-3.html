@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Завдання 3</title>
+    <link rel="stylesheet" href="task11.css">
+</head>
+<body>
+    <h2>Анкета користувача</h2>
+    <div class="form-container">
+        <form action="#" method="post">
+            <div class="anketa-grid">
+                <div class="anketa-row">
+                    <span class="anketa-num">1.</span>
+                    <label class="anketa-label" for="lastname">Прізвище</label>
+                    <div class="anketa-input"><input type="text" id="lastname" name="lastname" required></div>
+                </div>
+                <div class="anketa-row">
+                    <span class="anketa-num">2.</span>
+                    <label class="anketa-label" for="firstname">Ім'я, по батькові</label>
+                    <div class="anketa-input"><input type="text" id="firstname" name="firstname" required></div>
+                </div>
+                <div class="anketa-row">
+                    <span class="anketa-num">3.</span>
+                    <label class="anketa-label" for="birthday">Дата народження</label>
+                    <div class="anketa-input"><input type="date" id="birthday" name="birthday"></div>
+                </div>
+                <div class="anketa-row">
+                    <span class="anketa-num">4.</span>
+                    <label class="anketa-label" for="address">Домашня адреса</label>
+                    <div class="anketa-input"><input type="text" id="address" name="address"></div>
+                </div>
+                <div class="anketa-row">
+                    <span class="anketa-num">5.</span>
+                    <label class="anketa-label" for="place">Місце навчання (роботи)</label>
+                    <div class="anketa-input"><input type="text" id="place" name="place"></div>
+                </div>
+                <div class="anketa-row">
+                    <span class="anketa-num">6.</span>
+                    <label class="anketa-label" for="phone">Контактний телефон</label>
+                    <div class="anketa-input"><input type="tel" id="phone" name="phone"></div>
+                </div>
+                <div class="anketa-row">
+                    <span class="anketa-num">7.</span>
+                    <label class="anketa-label" for="email">E-mail</label>
+                    <div class="anketa-input"><input type="email" id="email" name="email"></div>
+                </div>
+                <div class="anketa-row" style="flex-direction: column; align-items: flex-start;">
+                    <div style="display: flex; gap: 15px;">
+                        <span class="anketa-num">8.</span>
+                        <span class="anketa-label">Область наукових інтересів (до 6 пунктів):</span>
+                    </div>
+                    <ol class="interests-list" style="width: 100%;">
+                        <li><input type="text" name="interest_1"></li>
+                        <li><input type="text" name="interest_2"></li>
+                        <li><input type="text" name="interest_3"></li>
+                        <li><input type="text" name="interest_4"></li>
+                        <li><input type="text" name="interest_5"></li>
+                        <li><input type="text" name="interest_6"></li>
+                    </ol>
+                </div>
+            </div>
+            <div class="btn-container" style="margin-top: 25px;">
+                <input type="reset" value="Відмінити введення">
+                <input type="submit" value="Надіслати дані (Етап 2)">
+            </div>
+        </form>
+    </div>
+</body>
+</html>

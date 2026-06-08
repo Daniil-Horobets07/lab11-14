@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Завдання 2</title>
+    <link rel="stylesheet" href="task11.css">
+</head>
+<body>
+    <h2>Завдання 2. Довільна форма з усіма типами елементів</h2>
+    <div class="form-container">
+        <form action="#" method="post" enctype="multipart/form-data">
+            <fieldset>
+                <legend>Реєстраційні дані</legend>
+                <div class="form-group">
+                    <label for="username">Логін:</label>
+                    <input type="text" id="username" name="username" maxlength="30" required>
+                </div>
+                <div class="form-group">
+                    <label for="pass">Пароль:</label>
+                    <input type="password" id="pass" name="pass" maxlength="10" required>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Особиста інформація</legend>
+                <div class="form-group">
+                    <label for="city">Місто проживання:</label>
+                    <select id="city" name="city">
+                        <option value="kyiv" selected>Київ</option>
+                        <option value="lviv">Львів</option>
+                    </select>
+                </div>
+                <div class="inline-group">
+                    <label>Ваш статус:</label>
+                    <div class="radio-checkbox-wrapper">
+                        <label><input type="radio" name="status" value="student" checked> Студент</label>
+                        <label><input type="radio" name="status" value="worker"> Працюю</label>
+                    </div>
+                </div>
+                <div class="inline-group">
+                    <label>Цікаві напрямки:</label>
+                    <div class="radio-checkbox-wrapper">
+                        <label><input type="checkbox" name="interest" value="web" checked> Frontend</label>
+                        <label><input type="checkbox" name="interest" value="design"> UI/UX Design</label>
+                    </div>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Додатково</legend>
+                <div class="form-group">
+                    <label for="resume">Завантажити резюме:</label>
+                    <input type="file" id="resume" name="resume">
+                </div>
+                <div class="form-group">
+                    <label for="notes">Про себе:</label>
+                    <textarea id="notes" name="notes" style="height: 100px;"></textarea>
+                </div>
+            </fieldset>
+            <div class="btn-container">
+                <input type="button" value="Показати дату" onclick="alert(Date());">
+                <input type="reset" value="СКАСУВАТИ">
+                <input type="submit" value="ВІДПРАВИТИ">
+            </div>
+        </form>
+    </div>
+</body>
+</html>

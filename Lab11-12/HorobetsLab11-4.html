@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Завдання 4</title>
+    <link rel="stylesheet" href="task11.css">
+</head>
+<body>
+    <h2>Завдання 4. Форма замовлення товарів</h2>
+    <div class="form-container">
+        <form action="#" method="post">
+            <div class="form-group">
+                <label for="bank_acc">Номер банківського рахунку:</label>
+                <input type="text" id="bank_acc" name="bank_acc" required>
+            </div>
+            <div class="form-group">
+                <label for="user_id">Особистий номер користувача:</label>
+                <input type="text" id="user_id" name="user_id" required>
+            </div>
+            <fieldset>
+                <legend>Виберіть товари</legend>
+                <div class="inline-group">
+                    <div class="radio-checkbox-wrapper">
+                        <label><input type="checkbox" name="product" value="laptop"> Ноутбук</label>
+                        <label><input type="checkbox" name="product" value="mouse"> Ігрова миша</label>
+                        <label><input type="checkbox" name="product" value="keyboard"> Механічна клавіатура</label>
+                        <label><input type="checkbox" name="product" value="monitor"> Ігровий монітор</label>
+                        <label><input type="checkbox" name="product" value="headphones"> Навушники</label>
+                        <label><input type="checkbox" name="product" value="pad"> Килимок для миші</label>
+                    </div>
+                </div>
+            </fieldset>
+            <div class="inline-group">
+                <label>Вид оплати:</label>
+                <div class="radio-checkbox-wrapper">
+                    <label><input type="radio" name="payment" value="cash" checked> Готівковий розрахунок</label>
+                    <label><input type="radio" name="payment" value="invoice"> Безготівковий розрахунок</label>
+                </div>
+            </div>
+            <fieldset>
+                <legend>Додаткова інформація</legend>
+                <div class="inline-group">
+                    <div class="radio-checkbox-wrapper" style="grid-template-columns: 1fr;">
+                        <label><input type="checkbox" name="info_balance" value="yes"> Дані про залишки на рахунку</label>
+                        <label><input type="checkbox" name="info_history" value="yes"> Список останніх виплат по рахунку</label>
+                    </div>
+                </div>
+            </fieldset>
+            <div class="form-group">
+                <label for="comments">Довільні коментарі:</label>
+                <textarea id="comments" name="comments" style="height: 100px;"></textarea>
+            </div>
+            <div class="btn-container">
+                <input type="reset" value="Очистити">
+                <input type="submit" value="Підтвердити замовлення">
+            </div>
+        </form>
+    </div>
+</body>
+</html>
